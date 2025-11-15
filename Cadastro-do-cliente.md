@@ -34,9 +34,9 @@
 5. O sistema exibe mensagem de **confirmação** do cadastro realizado com sucesso.
 
 **Pós-condição**
+
 _O novo paciente é salvo corretamente no sistema._
 
----
 
 ### UC2 – Verificação dos Campos Obrigatórios
 
@@ -54,6 +54,7 @@ _O novo paciente é salvo corretamente no sistema._
    - Se todos estiverem válidos → realiza o cadastro.
 
 **Pós-condição**
+
 _O cadastro só é salvo se todos os campos obrigatórios forem validados com sucesso._
 
 ### UC3 – Seleção de Convênio para Associar ao Paciente
@@ -72,4 +73,5 @@ _O cadastro só é salvo se todos os campos obrigatórios forem validados com su
 5. O sistema exibe mensagem confirmando o sucesso do cadastro.
 
 **Pós-condição**
+
 _O convênio selecionado é associado ao cadastro do paciente._
