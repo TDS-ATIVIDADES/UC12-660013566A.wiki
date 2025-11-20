@@ -160,7 +160,7 @@ Garantir que o sistema valida corretamente o formato do telefone.
 **Requisitos cobertos:**
 `RN05`, `RF02`
 
-## **CT07 – Seleção de convênio existente**
+### **CT07 – Seleção de convênio existente**
 
 **Objetivo:**
 Validar que o sistema permite selecionar um convênio válido e associá-lo ao paciente.
